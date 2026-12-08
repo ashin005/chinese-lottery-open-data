@@ -1,0 +1,37 @@
+name: Sync Daily Open Lottery CSV Dataset
+
+on:
+  schedule:
+    # 每日 22:15 北京时间 (14:15 UTC) 自动拉取最新公开开奖 CSV 并更新仓库
+    - cron: "15 14 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch latest CSVs and regenerate summary
+        run: python scripts/update_dataset.py --fetch
+
+      - name: Commit and push if updated
+        run: |
+          git config user.name "xinao-open-data-bot"
+          git config user.email "bot@1386668.com"
+          git add data/ README.md README.zh-TW.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(data): daily sync public draw CSVs ($(date -u +%Y-%m-%d))"
+            git push
+          else
+            echo "No dataset changes today."
+          fi

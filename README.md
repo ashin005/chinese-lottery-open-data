@@ -1,0 +1,100 @@
+# Open Chinese Lottery Historical Datasets（公开历史开奖数据集：新澳六合彩 / 超级大乐透 / 双色球）
+
+[![Daily Data Sync](https://img.shields.io/badge/sync-daily%20automated-0f766e.svg)](https://1386668.com/open-data/)
+[![Format: UTF-8 CSV](https://img.shields.io/badge/format-UTF--8%20CSV-blue.svg)](https://1386668.com/data-download/)
+[![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
+Clean, UTF-8 encoded, daily-updated public historical draw CSV datasets for statistical research, probability modeling, time-series visualization, and data-science benchmarks.  
+面向数据分析、概率统计教学、随机性检验与可视化的公开历史开奖 CSV 数据集（繁簡雙語 / Bilingual）。
+
+> **Upstream Open Data Portal / 官方开放数据与在线统计工具**：[新澳AI智算开放数据中心 (1386668.com/open-data/)](https://1386668.com/open-data/)
+
+---
+
+## Live Dataset Snapshot / 数据集实时快照
+
+<!-- LIVE_STATS_START -->
+- **数据最后同步**：`2026-12-08 16:16 UTC`
+- **新澳门六合彩**（`data/xinao-history.csv`）：共 **2393** 期（2020-05-18 至 2026-12-08），最新第 [`2026342`](https://1386668.com/history/2026342/) 期：`14 09 28 05 10 06` + 特码 **`12`（羊 · 红波）**
+- **超级大乐透**（`data/dlt-history.csv`）：共 **2958** 期，最新 第 `26140` 期（2026-12-07）
+- **福彩双色球**（`data/ssq-history.csv`）：共 **3537** 期，最新 第 `2026140` 期（2026-12-06）
+- **当前特码遗漏 Top 8**：`29`(151期)、`37`(126期)、`39`(108期)、`16`(89期)、`01`(86期)、`30`(80期)、`09`(79期)、`49`(77期)（完整遗漏统计：[tools/omission/](https://1386668.com/tools/omission/)）
+
+### 2026 丙午马年十二生肖 49 码参考表
+- **马**（5码）：`01 13 25 37 49`
+- **蛇**（4码）：`02 14 26 38`
+- **龙**（4码）：`03 15 27 39`
+- **兔**（4码）：`04 16 28 40`
+- **虎**（4码）：`05 17 29 41`
+- **牛**（4码）：`06 18 30 42`
+- **鼠**（4码）：`07 19 31 43`
+- **猪**（4码）：`08 20 32 44`
+- **狗**（4码）：`09 21 33 45`
+- **鸡**（4码）：`10 22 34 46`
+- **猴**（4码）：`11 23 35 47`
+- **羊**（4码）：`12 24 36 48`
+
+### 近 10 期开奖记录预览
+
+| 期号 | 开奖日期 | 平码 1–6 | 特码 | 生肖 · 波色 |
+| --- | --- | --- | --- | --- |
+| [2026342](https://1386668.com/history/2026342/) | 2026-12-08 | `14 09 28 05 10 06` | **`12`** | 羊 · 红波 |
+| [2026341](https://1386668.com/history/2026341/) | 2026-12-07 | `28 01 43 31 42 10` | **`04`** | 兔 · 蓝波 |
+| [2026340](https://1386668.com/history/2026340/) | 2026-12-06 | `24 45 01 26 03 30` | **`27`** | 龙 · 绿波 |
+| [2026339](https://1386668.com/history/2026339/) | 2026-12-05 | `16 03 30 38 24 25` | **`14`** | 蛇 · 蓝波 |
+| [2026338](https://1386668.com/history/2026338/) | 2026-12-04 | `02 22 19 09 46 40` | **`42`** | 牛 · 蓝波 |
+| [2026337](https://1386668.com/history/2026337/) | 2026-12-03 | `48 03 26 33 25 11` | **`02`** | 蛇 · 红波 |
+| [2026336](https://1386668.com/history/2026336/) | 2026-12-02 | `33 25 17 42 07 46` | **`02`** | 蛇 · 红波 |
+| [2026335](https://1386668.com/history/2026335/) | 2026-12-01 | `12 09 05 10 07 46` | **`22`** | 鸡 · 绿波 |
+| [2026334](https://1386668.com/history/2026334/) | 2026-11-30 | `14 28 41 20 45 29` | **`24`** | 羊 · 红波 |
+| [2026333](https://1386668.com/history/2026333/) | 2026-11-29 | `08 15 19 33 37 06` | **`43`** | 鼠 · 绿波 |
+<!-- LIVE_STATS_END -->
+
+---
+
+## Files & Schema / 文件与字段说明
+
+| File | Description | Key Columns | Online Tool / Reference |
+| --- | --- | --- | --- |
+| `data/xinao-history.csv` | 新澳门六合彩公开历史开奖（2020–2026，每日更新） | `期号,开奖日期,平码1..平码6,特码,平码生肖,特码生肖` | [最新开奖](https://1386668.com/latest/) · [历史归档](https://1386668.com/history/archive/page/1/) · [特码走势](https://1386668.com/statistics/special-trend/) |
+| `data/zodiac-wave-2026.csv` | 2026 年 1–49 号码波色、生肖、单双大小、尾数与频次表 | `number,wave_cn,wave_en,zodiac_2026,parity,size,tail,special_freq_2026,total_freq_2026` | [2026波色表](https://1386668.com/tools/wave-table/) · [2026生肖对照表](https://1386668.com/zodiac-table/) · [49码遗漏榜](https://1386668.com/tools/omission/) |
+| `data/dlt-history.csv` | 体彩超级大乐透公开历史开奖全量归档 | `期号,开奖日期,前区1..前区5,后区1,后区2,销售额,奖池` | [大乐透统计](https://1386668.com/dlt/statistics/) · [玩法规则](https://1386668.com/rules/dlt-rules/) |
+| `data/ssq-history.csv` | 福彩双色球公开历史开奖全量归档 | `期号,开奖日期,红球1..红球6,蓝球,销售额,奖池` | [双色球统计](https://1386668.com/ssq/statistics/) · [玩法规则](https://1386668.com/rules/ssq-rules/) |
+
+---
+
+## Quick Start (Python / pandas)
+
+```python
+import pandas as pd
+
+# Load directly from this repo or the live upstream CSV
+df = pd.read_csv("data/xinao-history.csv")
+print(df.head())
+
+# Compute empirical special-number frequency across all draws
+freq = df["特码"].value_counts().sort_index()
+print("Top 10 special numbers:\n", freq.sort_values(ascending=False).head(10))
+
+# Join with 2026 wave color & zodiac attributes
+ref = pd.read_csv("data/zodiac-wave-2026.csv")
+print(ref.groupby("wave_cn")["special_freq_2026"].sum())
+```
+
+---
+
+## Interactive Web Tools & Free Embed Widgets / 在线免费工具与挂件
+
+- **实时遗漏与冷热统计**：[49码实时遗漏总表](https://1386668.com/tools/omission/) · [号码冷热榜](https://1386668.com/tools/hotcold/) · [和值/跨度/尾数工具](https://1386668.com/tools/)
+- **波色与生肖对照**：[2026波色表全表（紅藍綠波）](https://1386668.com/tools/wave-table/) · [2026十二生肖号码对照表](https://1386668.com/zodiac-table/)
+- **站长免维护嵌入挂件（iframe）**：[免费开奖挂件中心](https://1386668.com/widgets/)
+- **AI / LLM 机器可读索引**：[llms.txt](https://1386668.com/llms.txt) · [llms-full.txt](https://1386668.com/llms-full.txt)
+
+---
+
+## Citation & Research Boundary / 引用与免责声明
+
+If you use this dataset in research, notebooks, or visualizations, please cite:
+> XINAO Open Data Center (`https://1386668.com/open-data/`), *Public Historical Draw Archive (2020–2026)*.
+
+**Disclaimer**: Every draw is an independent random event. Historical distributions, omissions, and frequencies are retrospective statistics only and cannot guarantee or predict future outcomes. This dataset is strictly for educational, statistical, and archival research.
