@@ -1,20 +1,22 @@
 # Open Chinese Lottery Historical Datasets（公开历史开奖数据集：新澳六合彩 / 超级大乐透 / 双色球）
 
 [![Daily Data Sync](https://img.shields.io/badge/sync-daily%20automated-0f766e.svg)](https://1386668.com/open-data/)
+[![GitHub Pages Portal](https://img.shields.io/badge/portal-GitHub%20Pages-0ea5e9.svg)](https://ashin005.github.io/chinese-lottery-open-data/)
 [![Format: UTF-8 CSV](https://img.shields.io/badge/format-UTF--8%20CSV-blue.svg)](https://1386668.com/data-download/)
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 Clean, UTF-8 encoded, daily-updated public historical draw CSV datasets for statistical research, probability modeling, time-series visualization, and data-science benchmarks.  
 面向数据分析、概率统计教学、随机性检验与可视化的公开历史开奖 CSV 数据集（繁簡雙語 / Bilingual）。
 
-> **Upstream Open Data Portal / 官方开放数据与在线统计工具**：[新澳AI智算开放数据中心 (1386668.com/open-data/)](https://1386668.com/open-data/)
+> **GitHub Pages 在线双语门户**：[https://ashin005.github.io/chinese-lottery-open-data/](https://ashin005.github.io/chinese-lottery-open-data/)  
+> **官方开放数据与在线统计工具**：[新澳AI智算开放数据中心 (1386668.com/open-data/)](https://1386668.com/open-data/) ｜ [繁體中文版 README](README.zh-TW.md)
 
 ---
 
 ## Live Dataset Snapshot / 数据集实时快照
 
 <!-- LIVE_STATS_START -->
-- **数据最后同步**：`2026-12-08 16:17 UTC`
+- **数据最后同步**：`2026-12-09 09:20 UTC`
 - **新澳门六合彩**（`data/xinao-history.csv`）：共 **2393** 期（2020-05-18 至 2026-12-08），最新第 [`2026342`](https://1386668.com/history/2026342/) 期：`14 09 28 05 10 06` + 特码 **`12`（羊 · 红波）**
 - **超级大乐透**（`data/dlt-history.csv`）：共 **2958** 期，最新 第 `26140` 期（2026-12-07）
 - **福彩双色球**（`data/ssq-history.csv`）：共 **3538** 期，最新 第 `2026141` 期（2026-12-08）
@@ -60,6 +62,7 @@ Clean, UTF-8 encoded, daily-updated public historical draw CSV datasets for stat
 | `data/zodiac-wave-2026.csv` | 2026 年 1–49 号码波色、生肖、单双大小、尾数与频次表 | `number,wave_cn,wave_en,zodiac_2026,parity,size,tail,special_freq_2026,total_freq_2026` | [2026波色表](https://1386668.com/tools/wave-table/) · [2026生肖对照表](https://1386668.com/zodiac-table/) · [49码遗漏榜](https://1386668.com/tools/omission/) |
 | `data/dlt-history.csv` | 体彩超级大乐透公开历史开奖全量归档 | `期号,开奖日期,前区1..前区5,后区1,后区2,销售额,奖池` | [大乐透统计](https://1386668.com/dlt/statistics/) · [玩法规则](https://1386668.com/rules/dlt-rules/) |
 | `data/ssq-history.csv` | 福彩双色球公开历史开奖全量归档 | `期号,开奖日期,红球1..红球6,蓝球,销售额,奖池` | [双色球统计](https://1386668.com/ssq/statistics/) · [玩法规则](https://1386668.com/rules/ssq-rules/) |
+| `docs/index.html` | GitHub Pages 繁简双语静态开放数据门户（每日自动刷新） | 实时快照、2026 生肖波色表、近 15 期与遗漏 Top 10 | [访问 GitHub Pages](https://ashin005.github.io/chinese-lottery-open-data/) |
 
 ---
 
@@ -85,16 +88,17 @@ print(ref.groupby("wave_cn")["special_freq_2026"].sum())
 
 ## Interactive Web Tools & Free Embed Widgets / 在线免费工具与挂件
 
-- **实时遗漏与冷热统计**：[49码实时遗漏总表](https://1386668.com/tools/omission/) · [号码冷热榜](https://1386668.com/tools/hotcold/) · [和值/跨度/尾数工具](https://1386668.com/tools/)
-- **波色与生肖对照**：[2026波色表全表（紅藍綠波）](https://1386668.com/tools/wave-table/) · [2026十二生肖号码对照表](https://1386668.com/zodiac-table/)
-- **站长免维护嵌入挂件（iframe）**：[免费开奖挂件中心](https://1386668.com/widgets/)
-- **AI / LLM 机器可读索引**：[llms.txt](https://1386668.com/llms.txt) · [llms-full.txt](https://1386668.com/llms-full.txt)
+- **实时遗漏、冷热与组合计算**：[49码实时遗漏总表](https://1386668.com/tools/omission/) · [号码冷热榜](https://1386668.com/tools/hotcold/) · [复式与胆拖注数计算器](https://1386668.com/tools/dantuo-calc/) · [21:32 开奖实况回放](https://1386668.com/live/)
+- **波色、生肖与平特统计**：[2026波色表全表（紅藍綠波）](https://1386668.com/tools/wave-table/) · [2026十二生肖号码对照表](https://1386668.com/zodiac-table/) · [平特一肖实证统计](https://1386668.com/pingte/)
+- **繁體中文 31 頁專區**：[繁體首頁](https://1386668.com/zh-hant/) · [2026 馬年生肖表](https://1386668.com/zh-hant/zodiac-table/) · [49 碼遺漏總表](https://1386668.com/zh-hant/tools/omission/) · [膽拖計算器](https://1386668.com/zh-hant/tools/dantuo-calc/)
+- **站长免维护嵌入挂件（iframe，支持浅色主题）**：[简体挂件中心](https://1386668.com/widgets/) · [繁體掛件中心](https://1386668.com/zh-hant/widgets/)
+- **AI / LLM 机器可读索引**：[llms.txt](https://1386668.com/llms.txt) · [llms-zh-hant.txt](https://1386668.com/llms-zh-hant.txt) · [llms-full.txt](https://1386668.com/llms-full.txt)
 
 ---
 
 ## Citation & Research Boundary / 引用与免责声明
 
 If you use this dataset in research, notebooks, or visualizations, please cite:
-> XINAO Open Data Center (`https://1386668.com/open-data/`), *Public Historical Draw Archive (2020–2026)*.
+> XINAO Open Data Center (`https://1386668.com/open-data/`), *Public Historical Draw Archive (2020–2026)*, CC BY 4.0.
 
 **Disclaimer**: Every draw is an independent random event. Historical distributions, omissions, and frequencies are retrospective statistics only and cannot guarantee or predict future outcomes. This dataset is strictly for educational, statistical, and archival research.
