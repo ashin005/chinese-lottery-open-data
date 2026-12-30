@@ -16,9 +16,9 @@ Clean, UTF-8 encoded, daily-updated public historical draw CSV datasets for stat
 ## Live Dataset Snapshot / 数据集实时快照
 
 <!-- LIVE_STATS_START -->
-- **数据最后同步**：`2026-12-29 21:10 UTC`
+- **数据最后同步**：`2026-12-30 20:44 UTC`
 - **新澳门六合彩**（`data/xinao-history.csv`）：共 **2414** 期（2020-05-18 至 2026-12-29），最新第 [`2026363`](https://1386668.com/history/2026363/) 期：`37 40 46 25 01 09` + 特码 **`07`（鼠 · 红波）**
-- **超级大乐透**（`data/dlt-history.csv`）：共 **2967** 期，最新 第 `26149` 期（2026-12-28）
+- **超级大乐透**（`data/dlt-history.csv`）：共 **2968** 期，最新 第 `26150` 期（2026-12-30）
 - **福彩双色球**（`data/ssq-history.csv`）：共 **3547** 期，最新 第 `2026150` 期（2026-12-29）
 - **当前特码遗漏 Top 8**：`29`(172期)、`37`(147期)、`39`(129期)、`09`(100期)、`35`(92期)、`33`(89期)、`10`(82期)、`32`(79期)（完整遗漏统计：[tools/omission/](https://1386668.com/tools/omission/)）
 
